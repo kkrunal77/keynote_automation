@@ -1,0 +1,409 @@
+[2026-05-16 12:13:19] MCP Server Connected
+[2026-05-16 12:14:01] User Prompt: drow a circle 
+[2026-05-16 12:14:20] MCP Server Connected
+[2026-05-16 12:14:48] User Prompt: can you drow a rectangle in keynote app
+[2026-05-16 12:14:51] Tool Called: open_keynote_app
+[2026-05-16 12:14:51] Arguments: {}
+[2026-05-16 12:14:57] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 12:14:57] Tool Called: create_new_slide
+[2026-05-16 12:14:57] Arguments: {}
+[2026-05-16 12:15:01] Tool Result: [TextContent(type='text', text='New slide created', annotations=None, meta=None)]
+[2026-05-16 12:15:01] Tool Called: draw_rectangle
+[2026-05-16 12:15:01] Arguments: {}
+[2026-05-16 12:15:04] Tool Result: [TextContent(type='text', text='Rectangle added', annotations=None, meta=None)]
+[2026-05-16 12:15:04] Tool Called: write_text
+[2026-05-16 12:15:04] Arguments: {'text': ''}
+[2026-05-16 12:15:05] Tool Result: [TextContent(type='text', text='Text added: ', annotations=None, meta=None)]
+[2026-05-16 12:15:31] MCP Server Connected
+[2026-05-16 12:15:50] User Prompt: "hellow world!"
+[2026-05-16 12:15:52] Tool Called: open_keynote_app
+[2026-05-16 12:15:52] Arguments: {}
+[2026-05-16 12:15:58] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 12:15:58] Tool Called: create_new_slide
+[2026-05-16 12:15:58] Arguments: {}
+[2026-05-16 12:16:02] Tool Result: [TextContent(type='text', text='New slide created', annotations=None, meta=None)]
+[2026-05-16 12:16:02] Tool Called: draw_rectangle
+[2026-05-16 12:16:02] Arguments: {}
+[2026-05-16 12:16:05] Tool Result: [TextContent(type='text', text='Rectangle added', annotations=None, meta=None)]
+[2026-05-16 12:16:05] Tool Called: write_text
+[2026-05-16 12:16:05] Arguments: {'text': 'hellow world!'}
+[2026-05-16 12:16:07] Tool Result: [TextContent(type='text', text='Text added: hellow world!', annotations=None, meta=None)]
+[2026-05-16 12:27:19] MCP Server Connected
+[2026-05-16 12:27:32] User Prompt: hellow world!
+[2026-05-16 12:27:35] Tool Called: open_keynote_app
+[2026-05-16 12:27:35] Arguments: {}
+[2026-05-16 12:27:40] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 12:27:40] Tool Called: create_new_slide
+[2026-05-16 12:27:40] Arguments: {}
+[2026-05-16 12:27:44] Tool Result: [TextContent(type='text', text='New slide created', annotations=None, meta=None)]
+[2026-05-16 12:27:44] Tool Called: show_slide_canvas
+[2026-05-16 12:27:44] Arguments: {}
+[2026-05-16 12:27:46] Tool Result: [TextContent(type='text', text='Slide canvas visible', annotations=None, meta=None)]
+[2026-05-16 12:27:46] Tool Called: draw_rectangle
+[2026-05-16 12:27:46] Arguments: {}
+[2026-05-16 12:27:48] Tool Result: [TextContent(type='text', text='Rectangle added', annotations=None, meta=None)]
+[2026-05-16 12:27:48] Tool Called: write_text
+[2026-05-16 12:27:48] Arguments: {'text': 'hellow world!'}
+[2026-05-16 12:27:50] Tool Result: [TextContent(type='text', text='Text added: hellow world!', annotations=None, meta=None)]
+[2026-05-16 12:28:33] MCP Server Connected
+[2026-05-16 12:28:39] User Prompt: hwllow world!
+[2026-05-16 12:28:42] Tool Called: open_keynote_app
+[2026-05-16 12:28:42] Arguments: {}
+[2026-05-16 12:28:48] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 12:28:48] Tool Called: create_new_slide
+[2026-05-16 12:28:48] Arguments: {}
+[2026-05-16 12:28:52] Tool Result: [TextContent(type='text', text='New slide created', annotations=None, meta=None)]
+[2026-05-16 12:28:52] Tool Called: show_slide_canvas
+[2026-05-16 12:28:52] Arguments: {}
+[2026-05-16 12:28:53] Tool Result: [TextContent(type='text', text='Slide canvas visible', annotations=None, meta=None)]
+[2026-05-16 12:28:53] Tool Called: draw_rectangle
+[2026-05-16 12:28:53] Arguments: {}
+[2026-05-16 12:28:56] Tool Result: [TextContent(type='text', text='Rectangle added', annotations=None, meta=None)]
+[2026-05-16 12:28:56] Tool Called: write_text
+[2026-05-16 12:28:56] Arguments: {'text': 'hwllow world!'}
+[2026-05-16 12:28:58] Tool Result: [TextContent(type='text', text='Text added: hwllow world!', annotations=None, meta=None)]
+[2026-05-16 12:34:49] MCP Server Connected
+[2026-05-16 12:35:19] User Prompt: Create a blank slide, draw a red circle, and write 'Testing automated Keynote' inside it.
+[2026-05-16 12:35:22] Tool Called: open_keynote_app
+[2026-05-16 12:35:22] Arguments: {}
+[2026-05-16 12:35:27] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 12:35:27] Tool Called: create_blank_slide
+[2026-05-16 12:35:27] Arguments: {}
+[2026-05-16 12:35:33] Tool Result: [TextContent(type='text', text='Blank slide created', annotations=None, meta=None)]
+[2026-05-16 12:35:33] Tool Called: show_slide_canvas
+[2026-05-16 12:35:33] Arguments: {}
+[2026-05-16 12:35:34] Tool Result: [TextContent(type='text', text='Slide canvas visible', annotations=None, meta=None)]
+[2026-05-16 12:35:34] Tool Called: draw_shape
+[2026-05-16 12:35:34] Arguments: {'shape_name': 'circle', 'color': 'red'}
+[2026-05-16 12:35:38] Tool Result: [TextContent(type='text', text='Circle added and filled with red', annotations=None, meta=None)]
+[2026-05-16 12:35:38] Tool Called: write_text
+[2026-05-16 12:35:38] Arguments: {'text': 'Testing automated Keynote'}
+[2026-05-16 12:35:40] Tool Result: [TextContent(type='text', text='Text added: Testing automated Keynote', annotations=None, meta=None)]
+[2026-05-16 12:39:03] MCP Server Connected
+[2026-05-16 12:39:16] User Prompt: hellow kk
+[2026-05-16 12:39:21] Tool Called: open_keynote_app
+[2026-05-16 12:39:21] Arguments: {}
+[2026-05-16 12:39:27] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 12:39:27] Tool Called: create_blank_slide
+[2026-05-16 12:39:27] Arguments: {}
+[2026-05-16 12:39:32] Tool Result: [TextContent(type='text', text='Blank slide created', annotations=None, meta=None)]
+[2026-05-16 12:39:32] Tool Called: show_slide_canvas
+[2026-05-16 12:39:32] Arguments: {}
+[2026-05-16 12:39:34] Tool Result: [TextContent(type='text', text='Slide canvas visible', annotations=None, meta=None)]
+[2026-05-16 12:39:34] Tool Called: draw_shape
+[2026-05-16 12:39:34] Arguments: {'shape_name': 'rectangle', 'color': 'blue'}
+[2026-05-16 12:39:35] Tool Result: [TextContent(type='text', text='Rectangle added and filled with blue', annotations=None, meta=None)]
+[2026-05-16 12:39:35] Tool Called: write_text
+[2026-05-16 12:39:35] Arguments: {'text': 'hellow kk'}
+[2026-05-16 12:39:37] Tool Result: [TextContent(type='text', text='Text added: hellow kk', annotations=None, meta=None)]
+[2026-05-16 12:39:52] MCP Server Connected
+[2026-05-16 12:40:03] User Prompt: hellow KK!
+[2026-05-16 12:40:14] Tool Called: open_keynote_app
+[2026-05-16 12:40:14] Arguments: {}
+[2026-05-16 12:40:19] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 12:40:19] Tool Called: create_blank_slide
+[2026-05-16 12:40:19] Arguments: {}
+[2026-05-16 12:40:25] Tool Result: [TextContent(type='text', text='Blank slide created', annotations=None, meta=None)]
+[2026-05-16 12:40:25] Tool Called: show_slide_canvas
+[2026-05-16 12:40:25] Arguments: {}
+[2026-05-16 12:40:26] Tool Result: [TextContent(type='text', text='Slide canvas visible', annotations=None, meta=None)]
+[2026-05-16 12:40:26] Tool Called: draw_shape
+[2026-05-16 12:40:26] Arguments: {'shape_name': 'rectangle', 'color': 'blue'}
+[2026-05-16 12:40:28] Tool Result: [TextContent(type='text', text='Rectangle added and filled with blue', annotations=None, meta=None)]
+[2026-05-16 12:40:28] Tool Called: write_text
+[2026-05-16 12:40:28] Arguments: {'text': 'hellow KK!'}
+[2026-05-16 12:40:30] Tool Result: [TextContent(type='text', text='Text added: hellow KK!', annotations=None, meta=None)]
+[2026-05-16 12:44:37] MCP Server Connected
+[2026-05-16 12:44:49] User Prompt: agag og suno gi
+[2026-05-16 12:44:56] Tool Called: open_keynote_app
+[2026-05-16 12:44:56] Arguments: {}
+[2026-05-16 12:45:01] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 12:45:01] Tool Called: create_blank_slide
+[2026-05-16 12:45:01] Arguments: {}
+[2026-05-16 12:45:07] Tool Result: [TextContent(type='text', text='Blank slide created', annotations=None, meta=None)]
+[2026-05-16 12:45:07] Tool Called: show_slide_canvas
+[2026-05-16 12:45:07] Arguments: {}
+[2026-05-16 12:45:08] Tool Result: [TextContent(type='text', text='Slide canvas visible', annotations=None, meta=None)]
+[2026-05-16 12:45:08] Tool Called: draw_shape
+[2026-05-16 12:45:08] Arguments: {'shape_name': 'rectangle', 'color': 'blue'}
+[2026-05-16 12:45:10] Tool Result: [TextContent(type='text', text='Rectangle added and made bigger', annotations=None, meta=None)]
+[2026-05-16 12:45:10] Tool Called: write_text
+[2026-05-16 12:45:10] Arguments: {'text': 'agag og suno gi'}
+[2026-05-16 12:45:11] Tool Result: [TextContent(type='text', text='Text added: agag og suno gi', annotations=None, meta=None)]
+[2026-05-16 12:48:34] MCP Server Connected
+[2026-05-16 12:48:45] User Prompt: hellow world!
+[2026-05-16 12:48:49] Tool Called: open_keynote_app
+[2026-05-16 12:48:49] Arguments: {}
+[2026-05-16 12:48:54] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 12:48:54] Tool Called: create_blank_slide
+[2026-05-16 12:48:54] Arguments: {}
+[2026-05-16 12:49:00] Tool Result: [TextContent(type='text', text='Blank slide created', annotations=None, meta=None)]
+[2026-05-16 12:49:00] Tool Called: show_slide_canvas
+[2026-05-16 12:49:00] Arguments: {}
+[2026-05-16 12:49:01] Tool Result: [TextContent(type='text', text='Slide canvas visible', annotations=None, meta=None)]
+[2026-05-16 12:49:01] Tool Called: draw_shape
+[2026-05-16 12:49:01] Arguments: {'shape_name': 'rectangle', 'color': 'blue'}
+[2026-05-16 12:49:03] Tool Result: [TextContent(type='text', text='Rectangle added and made bigger', annotations=None, meta=None)]
+[2026-05-16 12:49:03] Tool Called: write_text
+[2026-05-16 12:49:03] Arguments: {'text': 'hellow world!'}
+[2026-05-16 12:49:03] Tool Result: [TextContent(type='text', text='Text added: hellow world!', annotations=None, meta=None)]
+[2026-05-16 12:51:44] MCP Server Connected
+[2026-05-16 12:51:56] User Prompt: Hellow Krunal!
+[2026-05-16 12:52:05] Tool Called: open_keynote_app
+[2026-05-16 12:52:05] Arguments: {}
+[2026-05-16 12:52:10] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 12:52:10] Tool Called: create_blank_slide
+[2026-05-16 12:52:10] Arguments: {}
+[2026-05-16 12:52:16] Tool Result: [TextContent(type='text', text='Blank slide created', annotations=None, meta=None)]
+[2026-05-16 12:52:16] Tool Called: show_slide_canvas
+[2026-05-16 12:52:16] Arguments: {}
+[2026-05-16 12:52:17] Tool Result: [TextContent(type='text', text='Slide canvas visible', annotations=None, meta=None)]
+[2026-05-16 12:52:17] Tool Called: draw_shape
+[2026-05-16 12:52:17] Arguments: {'color': 'blue', 'shape_name': 'rectangle'}
+[2026-05-16 12:52:19] Tool Result: [TextContent(type='text', text='Rectangle added and made bigger', annotations=None, meta=None)]
+[2026-05-16 12:52:19] Tool Called: write_text
+[2026-05-16 12:52:19] Arguments: {'text': 'Hellow Krunal!'}
+[2026-05-16 12:52:19] Tool Result: [TextContent(type='text', text='Text added: Hellow Krunal!', annotations=None, meta=None)]
+[2026-05-16 12:54:08] MCP Server Connected
+[2026-05-16 12:54:17] User Prompt: Hellow Krunal!
+[2026-05-16 12:54:20] Tool Called: open_keynote_app
+[2026-05-16 12:54:20] Arguments: {}
+[2026-05-16 12:54:25] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 12:54:25] Tool Called: create_blank_slide
+[2026-05-16 12:54:25] Arguments: {}
+[2026-05-16 12:54:31] Tool Result: [TextContent(type='text', text='Blank slide created', annotations=None, meta=None)]
+[2026-05-16 12:54:31] Tool Called: show_slide_canvas
+[2026-05-16 12:54:31] Arguments: {}
+[2026-05-16 12:54:32] Tool Result: [TextContent(type='text', text='Slide canvas visible', annotations=None, meta=None)]
+[2026-05-16 12:54:32] Tool Called: draw_shape
+[2026-05-16 12:54:32] Arguments: {'shape_name': 'rectangle', 'color': 'yellow'}
+[2026-05-16 12:54:34] Tool Result: [TextContent(type='text', text='Rectangle added and made bigger', annotations=None, meta=None)]
+[2026-05-16 12:54:34] Tool Called: write_text
+[2026-05-16 12:54:34] Arguments: {'text': 'Hello Krunal!'}
+[2026-05-16 12:54:34] Tool Result: [TextContent(type='text', text='Text added: Hello Krunal!', annotations=None, meta=None)]
+[2026-05-16 12:54:35] Tool Called: modify_shape_color
+[2026-05-16 12:54:35] Arguments: {'color': 'green'}
+[2026-05-16 12:54:36] Tool Result: [TextContent(type='text', text='Shape color changed to green', annotations=None, meta=None)]
+[2026-05-16 12:57:02] MCP Server Connected
+[2026-05-16 12:57:09] User Prompt: sdfghjueyycwecey
+[2026-05-16 12:57:32] Tool Called: open_keynote_app
+[2026-05-16 12:57:32] Arguments: {}
+[2026-05-16 12:57:37] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 12:57:53] MCP Server Connected
+[2026-05-16 12:57:59] User Prompt: krunal
+[2026-05-16 12:58:03] Tool Called: open_keynote_app
+[2026-05-16 12:58:03] Arguments: {}
+[2026-05-16 12:58:08] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 12:58:08] Tool Called: create_blank_slide
+[2026-05-16 12:58:08] Arguments: {}
+[2026-05-16 12:58:14] Tool Result: [TextContent(type='text', text='Blank slide created', annotations=None, meta=None)]
+[2026-05-16 12:58:14] Tool Called: show_slide_canvas
+[2026-05-16 12:58:14] Arguments: {}
+[2026-05-16 12:58:15] Tool Result: [TextContent(type='text', text='Slide canvas visible', annotations=None, meta=None)]
+[2026-05-16 12:58:15] Tool Called: draw_shape
+[2026-05-16 12:58:15] Arguments: {'shape_name': 'rectangle', 'color': 'yellow'}
+[2026-05-16 12:58:17] Tool Result: [TextContent(type='text', text='Rectangle added and made bigger', annotations=None, meta=None)]
+[2026-05-16 12:58:17] Tool Called: write_text
+[2026-05-16 12:58:17] Arguments: {'text': 'krunal'}
+[2026-05-16 12:58:18] Tool Result: [TextContent(type='text', text='Text added: krunal', annotations=None, meta=None)]
+[2026-05-16 12:58:18] Tool Called: modify_shape_color
+[2026-05-16 12:58:18] Arguments: {'color': 'green'}
+[2026-05-16 12:58:19] Tool Result: [TextContent(type='text', text='Shape color changed to green', annotations=None, meta=None)]
+[2026-05-16 13:03:46] MCP Server Connected
+[2026-05-16 13:03:53] User Prompt: krunal!
+[2026-05-16 13:03:58] Tool Called: open_keynote_app
+[2026-05-16 13:03:58] Arguments: {}
+[2026-05-16 13:04:03] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 13:04:03] Tool Called: create_blank_slide
+[2026-05-16 13:04:03] Arguments: {}
+[2026-05-16 13:04:09] Tool Result: [TextContent(type='text', text='Blank slide created', annotations=None, meta=None)]
+[2026-05-16 13:04:09] Tool Called: show_slide_canvas
+[2026-05-16 13:04:09] Arguments: {}
+[2026-05-16 13:04:10] Tool Result: [TextContent(type='text', text='Slide canvas visible', annotations=None, meta=None)]
+[2026-05-16 13:04:10] Tool Called: draw_shape
+[2026-05-16 13:04:10] Arguments: {'shape_name': 'rectangle', 'color': 'yellow'}
+[2026-05-16 13:04:12] Tool Result: [TextContent(type='text', text='Rectangle added and made bigger', annotations=None, meta=None)]
+[2026-05-16 13:04:12] Tool Called: modify_shape_color
+[2026-05-16 13:04:12] Arguments: {'color': 'yellow'}
+[2026-05-16 13:04:12] Tool Result: [TextContent(type='text', text='Error setting color: 150:203: execution error: Keynote Creator Studio got an error: Can’t set background color of shape 1 of slide 1 of document id "E7952004-2933-4BB0-8157-A6FF5086E15F" to {65535, 65535, 0}. (-10006)', annotations=None, meta=None)]
+[2026-05-16 13:04:12] Tool Called: write_text
+[2026-05-16 13:04:12] Arguments: {'text': 'krunal!'}
+[2026-05-16 13:04:13] Tool Result: [TextContent(type='text', text='Text added: krunal!', annotations=None, meta=None)]
+[2026-05-16 13:04:13] Tool Called: modify_shape_color
+[2026-05-16 13:04:13] Arguments: {'color': 'green'}
+[2026-05-16 13:04:13] Tool Result: [TextContent(type='text', text='Error setting color: 150:199: execution error: Keynote Creator Studio got an error: Can’t set background color of shape 1 of slide 1 of document id "E7952004-2933-4BB0-8157-A6FF5086E15F" to {0, 52428, 0}. (-10006)', annotations=None, meta=None)]
+[2026-05-16 13:23:00] MCP Server Connected
+[2026-05-16 13:23:16] User Prompt: Hello Krunal!
+[2026-05-16 13:23:20] Tool Called: open_keynote_app
+[2026-05-16 13:23:20] Arguments: {}
+[2026-05-16 13:23:24] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 13:23:24] Tool Called: create_blank_slide
+[2026-05-16 13:23:24] Arguments: {}
+[2026-05-16 13:23:28] Tool Result: [TextContent(type='text', text='Blank slide created', annotations=None, meta=None)]
+[2026-05-16 13:23:28] Tool Called: show_slide_canvas
+[2026-05-16 13:23:28] Arguments: {}
+[2026-05-16 13:23:30] Tool Result: [TextContent(type='text', text='Slide canvas visible', annotations=None, meta=None)]
+[2026-05-16 13:23:30] Tool Called: draw_shape
+[2026-05-16 13:23:30] Arguments: {'color': 'yellow', 'shape_name': 'rectangle'}
+[2026-05-16 13:23:34] Tool Result: [TextContent(type='text', text='Rectangle added and made bigger', annotations=None, meta=None)]
+[2026-05-16 13:23:34] Tool Called: modify_shape_color
+[2026-05-16 13:23:34] Arguments: {'color': 'yellow'}
+[2026-05-16 13:23:38] Tool Result: [TextContent(type='text', text='Shape color changed to yellow', annotations=None, meta=None)]
+[2026-05-16 13:23:38] Tool Called: write_text
+[2026-05-16 13:23:38] Arguments: {'text': 'Hello Krunal!'}
+[2026-05-16 13:23:42] Tool Result: [TextContent(type='text', text='Text added: Hello Krunal!', annotations=None, meta=None)]
+[2026-05-16 13:23:42] Tool Called: modify_shape_color
+[2026-05-16 13:23:42] Arguments: {'color': 'green'}
+[2026-05-16 13:23:46] Tool Result: [TextContent(type='text', text='Shape color changed to green', annotations=None, meta=None)]
+[2026-05-16 13:32:56] MCP Server Connected
+[2026-05-16 13:33:08] User Prompt: Hellow World!
+[2026-05-16 13:33:11] Tool Called: open_keynote_app
+[2026-05-16 13:33:11] Arguments: {}
+[2026-05-16 13:33:15] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 13:33:15] Tool Called: create_blank_slide
+[2026-05-16 13:33:15] Arguments: {}
+[2026-05-16 13:33:19] Tool Result: [TextContent(type='text', text='Blank slide created', annotations=None, meta=None)]
+[2026-05-16 13:33:19] Tool Called: show_slide_canvas
+[2026-05-16 13:33:19] Arguments: {}
+[2026-05-16 13:33:20] Tool Result: [TextContent(type='text', text='Slide canvas visible', annotations=None, meta=None)]
+[2026-05-16 13:33:20] Tool Called: draw_shape
+[2026-05-16 13:33:20] Arguments: {'shape_name': 'rectangle', 'color': 'yellow'}
+[2026-05-16 13:33:30] Tool Result: [TextContent(type='text', text='Rectangle added and made bigger', annotations=None, meta=None)]
+[2026-05-16 13:33:30] Tool Called: write_text
+[2026-05-16 13:33:30] Arguments: {'text': 'Hello World!'}
+[2026-05-16 13:33:30] Tool Result: [TextContent(type='text', text='Text added: Hello World!', annotations=None, meta=None)]
+[2026-05-16 13:33:30] Tool Called: modify_shape_color
+[2026-05-16 13:33:30] Arguments: {'color': 'green'}
+[2026-05-16 13:33:38] Tool Result: [TextContent(type='text', text='Shape color changed to green', annotations=None, meta=None)]
+[2026-05-16 13:44:59] MCP Server Connected
+[2026-05-16 13:45:02] User Prompt: krunal
+[2026-05-16 13:45:09] Tool Called: open_keynote_app
+[2026-05-16 13:45:09] Arguments: {}
+[2026-05-16 13:45:13] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 13:45:13] Tool Called: create_blank_slide
+[2026-05-16 13:45:13] Arguments: {}
+[2026-05-16 13:45:16] Tool Result: [TextContent(type='text', text='Blank slide created', annotations=None, meta=None)]
+[2026-05-16 13:45:16] Tool Called: show_slide_canvas
+[2026-05-16 13:45:16] Arguments: {}
+[2026-05-16 13:45:17] Tool Result: [TextContent(type='text', text='Slide canvas visible', annotations=None, meta=None)]
+[2026-05-16 13:45:17] Tool Called: draw_shape
+[2026-05-16 13:45:17] Arguments: {'shape_name': 'rectangle', 'color': 'yellow'}
+[2026-05-16 13:45:23] Tool Result: [TextContent(type='text', text='Rectangle added and made bigger', annotations=None, meta=None)]
+[2026-05-16 13:45:23] Tool Called: write_text
+[2026-05-16 13:45:23] Arguments: {'text': 'krunal'}
+[2026-05-16 13:45:23] Tool Result: [TextContent(type='text', text='Text added: krunal', annotations=None, meta=None)]
+[2026-05-16 13:45:23] Tool Called: modify_shape_color
+[2026-05-16 13:45:23] Arguments: {'color': 'green'}
+[2026-05-16 13:45:31] Tool Result: [TextContent(type='text', text='Shape color changed to green', annotations=None, meta=None)]
+[2026-05-16 13:48:59] MCP Server Connected
+[2026-05-16 13:49:02] User Prompt: krunal
+[2026-05-16 13:49:06] Tool Called: open_keynote_app
+[2026-05-16 13:49:06] Arguments: {}
+[2026-05-16 13:49:10] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 13:49:10] Tool Called: create_blank_slide
+[2026-05-16 13:49:10] Arguments: {}
+[2026-05-16 13:49:13] Tool Result: [TextContent(type='text', text='Blank slide created', annotations=None, meta=None)]
+[2026-05-16 13:49:13] Tool Called: show_slide_canvas
+[2026-05-16 13:49:13] Arguments: {}
+[2026-05-16 13:49:14] Tool Result: [TextContent(type='text', text='Slide canvas visible', annotations=None, meta=None)]
+[2026-05-16 13:49:14] Tool Called: draw_shape
+[2026-05-16 13:49:14] Arguments: {'shape_name': 'rectangle', 'color': 'yellow'}
+[2026-05-16 13:49:20] Tool Result: [TextContent(type='text', text='Rectangle added and made bigger', annotations=None, meta=None)]
+[2026-05-16 13:49:20] Tool Called: modify_shape_color
+[2026-05-16 13:49:20] Arguments: {'color': 'yellow'}
+[2026-05-16 13:49:28] Tool Result: [TextContent(type='text', text='Shape color changed to yellow', annotations=None, meta=None)]
+[2026-05-16 13:49:28] Tool Called: write_text
+[2026-05-16 13:49:28] Arguments: {'text': 'krunal'}
+[2026-05-16 13:49:28] Tool Result: [TextContent(type='text', text='Text added: krunal', annotations=None, meta=None)]
+[2026-05-16 13:49:28] Tool Called: modify_shape_color
+[2026-05-16 13:49:28] Arguments: {'color': 'green'}
+[2026-05-16 13:49:34] Tool Result: [TextContent(type='text', text='Shape color changed to green', annotations=None, meta=None)]
+[2026-05-16 23:36:24] MCP Server Connected
+[2026-05-16 23:36:29] User Prompt: krunal!
+[2026-05-16 23:36:33] Tool Called: open_keynote_app
+[2026-05-16 23:36:33] Arguments: {}
+[2026-05-16 23:36:37] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 23:36:37] Tool Called: create_blank_slide
+[2026-05-16 23:36:37] Arguments: {}
+[2026-05-16 23:36:39] Tool Result: [TextContent(type='text', text='Blank slide created', annotations=None, meta=None)]
+[2026-05-16 23:36:39] Tool Called: show_slide_canvas
+[2026-05-16 23:36:39] Arguments: {}
+[2026-05-16 23:36:40] Tool Result: [TextContent(type='text', text='Slide canvas visible', annotations=None, meta=None)]
+[2026-05-16 23:36:40] Tool Called: draw_shape
+[2026-05-16 23:36:40] Arguments: {'shape_name': 'rectangle', 'color': 'yellow'}
+[2026-05-16 23:36:47] Tool Result: [TextContent(type='text', text='Rectangle added and made bigger', annotations=None, meta=None)]
+[2026-05-16 23:36:47] Tool Called: modify_shape_color
+[2026-05-16 23:36:47] Arguments: {'color': 'yellow'}
+[2026-05-16 23:36:55] Tool Result: [TextContent(type='text', text='Shape color changed to yellow', annotations=None, meta=None)]
+[2026-05-16 23:36:55] Tool Called: write_text
+[2026-05-16 23:36:55] Arguments: {'text': 'krunal!'}
+[2026-05-16 23:36:55] Tool Result: [TextContent(type='text', text='Text added: krunal!', annotations=None, meta=None)]
+[2026-05-16 23:36:55] Tool Called: modify_shape_color
+[2026-05-16 23:36:55] Arguments: {'color': 'green'}
+[2026-05-16 23:37:01] Tool Result: [TextContent(type='text', text='Shape color changed to green', annotations=None, meta=None)]
+[2026-05-16 23:49:56] MCP Server Connected
+[2026-05-16 23:50:08] User Prompt: Hellow Krunal!
+[2026-05-16 23:50:25] Tool Called: open_keynote_app
+[2026-05-16 23:50:25] Arguments: {}
+[2026-05-16 23:50:30] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 23:50:38] MCP Server Connected
+[2026-05-16 23:50:48] User Prompt: Hellow Krunal!
+[2026-05-16 23:50:51] Tool Called: open_keynote_app
+[2026-05-16 23:50:51] Arguments: {}
+[2026-05-16 23:50:55] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 23:51:10] MCP Server Connected
+[2026-05-16 23:51:20] User Prompt: Hellow!
+[2026-05-16 23:51:41] Tool Called: open_keynote_app
+[2026-05-16 23:51:41] Arguments: {}
+[2026-05-16 23:51:45] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 23:51:59] MCP Server Connected
+[2026-05-16 23:52:04] User Prompt: krunal!
+[2026-05-16 23:52:14] Tool Called: open_keynote_app
+[2026-05-16 23:52:14] Arguments: {}
+[2026-05-16 23:52:18] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 23:52:18] Tool Called: create_blank_slide
+[2026-05-16 23:52:18] Arguments: {}
+[2026-05-16 23:52:20] Tool Result: [TextContent(type='text', text='Blank slide created', annotations=None, meta=None)]
+[2026-05-16 23:52:20] Tool Called: show_slide_canvas
+[2026-05-16 23:52:20] Arguments: {}
+[2026-05-16 23:52:21] Tool Result: [TextContent(type='text', text='Slide canvas visible', annotations=None, meta=None)]
+[2026-05-16 23:52:21] Tool Called: draw_shape
+[2026-05-16 23:52:21] Arguments: {'shape_name': 'rectangle', 'color': 'yellow'}
+[2026-05-16 23:52:28] Tool Result: [TextContent(type='text', text='Rectangle added and made bigger', annotations=None, meta=None)]
+[2026-05-16 23:52:28] Tool Called: modify_shape_color
+[2026-05-16 23:52:28] Arguments: {'color': 'yellow'}
+[2026-05-16 23:52:36] Tool Result: [TextContent(type='text', text='Shape color changed to yellow', annotations=None, meta=None)]
+[2026-05-16 23:52:36] Tool Called: write_text
+[2026-05-16 23:52:36] Arguments: {'text': 'krunal!'}
+[2026-05-16 23:52:36] Tool Result: [TextContent(type='text', text='Text added: krunal!', annotations=None, meta=None)]
+[2026-05-16 23:52:36] Tool Called: modify_shape_color
+[2026-05-16 23:52:36] Arguments: {'color': 'green'}
+[2026-05-16 23:52:42] Tool Result: [TextContent(type='text', text='Shape color changed to green', annotations=None, meta=None)]
+[2026-05-16 23:52:56] MCP Server Connected
+[2026-05-16 23:53:04] User Prompt: krunal Hellow
+[2026-05-16 23:53:11] Tool Called: open_keynote_app
+[2026-05-16 23:53:11] Arguments: {}
+[2026-05-16 23:53:15] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 23:54:32] MCP Server Connected
+[2026-05-16 23:54:37] User Prompt: krunal!
+[2026-05-16 23:54:46] Tool Called: open_keynote_app
+[2026-05-16 23:54:46] Arguments: {}
+[2026-05-16 23:54:50] Tool Result: [TextContent(type='text', text='Keynote opened', annotations=None, meta=None)]
+[2026-05-16 23:54:50] Tool Called: create_blank_slide
+[2026-05-16 23:54:50] Arguments: {}
+[2026-05-16 23:54:53] Tool Result: [TextContent(type='text', text='Blank slide created', annotations=None, meta=None)]
+[2026-05-16 23:54:53] Tool Called: show_slide_canvas
+[2026-05-16 23:54:53] Arguments: {}
+[2026-05-16 23:54:54] Tool Result: [TextContent(type='text', text='Slide canvas visible', annotations=None, meta=None)]
+[2026-05-16 23:54:54] Tool Called: draw_shape
+[2026-05-16 23:54:54] Arguments: {'color': 'yellow', 'shape_name': 'rectangle'}
+[2026-05-16 23:55:00] Tool Result: [TextContent(type='text', text='Rectangle added and made bigger', annotations=None, meta=None)]
+[2026-05-16 23:55:00] Tool Called: modify_shape_color
+[2026-05-16 23:55:00] Arguments: {'color': 'yellow'}
+[2026-05-16 23:55:08] Tool Result: [TextContent(type='text', text='Shape color changed to yellow', annotations=None, meta=None)]
+[2026-05-16 23:55:08] Tool Called: write_text
+[2026-05-16 23:55:08] Arguments: {'text': 'krunal!'}
+[2026-05-16 23:55:08] Tool Result: [TextContent(type='text', text='Text added: krunal!', annotations=None, meta=None)]
+[2026-05-16 23:55:08] Tool Called: modify_shape_color
+[2026-05-16 23:55:08] Arguments: {'color': 'green'}
+[2026-05-16 23:55:15] Tool Result: [TextContent(type='text', text='Shape color changed to green', annotations=None, meta=None)]
